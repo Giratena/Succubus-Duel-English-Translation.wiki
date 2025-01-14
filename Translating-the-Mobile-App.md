@@ -1,1 +1,1 @@
-imporitng
+# Translating the Mobile App
