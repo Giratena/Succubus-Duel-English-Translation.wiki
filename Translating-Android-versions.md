@@ -20,6 +20,8 @@ Prerequisites:
 
 This way is the most straight forward way. Though copying the files in this way can take some time. Because Android normally limits accessing the android/data folder, you'll need to plug your phone into your computer to do this step.
 
+## Manually copying the translation over via PC
+
 1. Download the translation patch [here](https://github.com/Giratena/Succubus-Duel-English-Translation/releases)
 2. Plug your phone into your computer (choosing to browse files in explorer when prompted)
 3. Copy and paste the translation patch files into the English folder of the app. This folder will usually be something like: 
