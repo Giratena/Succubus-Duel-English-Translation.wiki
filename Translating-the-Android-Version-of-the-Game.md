@@ -82,7 +82,7 @@ Normally you can't just copy files in the android/data folder without a computer
 
 12. Give `rish` execute privlages by running the command `chmod +x rish`.
 
-13. Check rish is running by running the command `./rish -c "ls". If it is then congrats you can now run adb commands on your phone!
+13. Check rish is running by running the command `./rish -c "ls"`. If it is then congrats you can now run adb commands on your phone!
 
 ## Using Shizuku to copy the translation files over into the game.
 Congradulations on getting this far! Now we can finally use rish to transfer the files into the game withou using a computer to do so!
