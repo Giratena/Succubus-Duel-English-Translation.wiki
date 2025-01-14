@@ -93,7 +93,7 @@ Congradulations on getting this far! Now we can finally use rish to transfer the
 ```
 This will quickly copy all the transltion files over and boom! Your game is translated! You did it!
 
-## Aliasing commands to something shorter in the .bashrc so you don't have to write so much
+## Aliasing commands in .bashrc
 You're probably thinking, "Gira, those commands are way too long. I don't want to write them all the time!" And you're absolutely right xD
 So, I'll explain one last thing on how you can make things way easier by condensing the commands into an alias.
 15. Run the command `nano .bashrc`
