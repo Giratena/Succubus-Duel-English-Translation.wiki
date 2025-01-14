@@ -16,7 +16,7 @@ There are two ways:
 
 Prerequisites:
 - A PC
-- A USB Drive
+- A USB Cable
 
 This way is the most straight forward way. Though copying the files in this way can take some time. Because Android normally limits accessing the android/data folder, you'll need to plug your phone into your computer to do this step.
 
