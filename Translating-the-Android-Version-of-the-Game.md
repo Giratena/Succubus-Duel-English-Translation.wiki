@@ -104,8 +104,8 @@ alias translationExport='~/rish -c "cp -rf /storage/emulated/0/Translation/Succu
 ```
 >(Note: You can also create a .bashrc file and copy it and then transfer it to your phone if you don't want to write it out on your phone!)
 17. Restart Termux by clicking 'exit' on the drop down notifcation, and open it again!
-- You can now update the translation by running the command `goToSuccubusDuelTranslation`
-- You copy the translation files to the game by running the command `translationExport`. (Keep in mind Shizuku must be running for you to do this).
+- You can update the translation (and go to the translation folder) by running the command `goToSuccubusDuelTranslation`
+- You can copy the translation files to the game by running the command `translationExport`. (Keep in mind Shizuku must be running for you to do this).
 
 And that's it! Congradulations you made it! Give yourself a pat on your back ^^
 
