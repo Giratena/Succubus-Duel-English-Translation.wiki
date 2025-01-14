@@ -19,7 +19,7 @@ Prerequisites:
 - A PC
 - A USB Drive
 
-This way is the most straight forward way, though copying the files in this way can take some time. Because Android normally limits accessing the android/data folder, you'll need to plug 
+This way is the most straight forward way. Though copying the files in this way can take some time. Because Android normally limits accessing the android/data folder, you'll need to plug your phone into your computer to do this step.
 
 1. Download the translation patch [here](https://github.com/Giratena/Succubus-Duel-English-Translation/releases)
 2. Plug your phone into your computer (choosing to browse files in explorer when prompted)
@@ -35,3 +35,12 @@ Pros:
  
 Cons:
 - A little tricky 
+
+Prerequisites:
+- [Termux](https://play.google.com/store/apps/details?id=com.termux)
+- [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)
+- A Github account
+
+This way is basically the advanced way of doing it without the need of a computer. It's also repeatable, and easy to quickly patch the game with the latest version of the translation at any point. This is the method I have set up so I can quickly translate things in the game and then test it on mobile ^^
+
+It is however a little tricky and will require some technical steps that I expect many may be unfamiliar with. Still, I'll do my very best to explain how to do it!
