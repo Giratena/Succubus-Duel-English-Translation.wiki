@@ -103,8 +103,9 @@ alias goToSuccubusDuelTranslation="cd ~/storage/shared/Translation/Succubus-Duel
 alias translationExport='~/rish -c "cp -rf /storage/emulated/0/Translation/Succubus-Duel-English-Translation/CSV/Language/English/* storage/emulated/0/Android/data/com.IrojikakeMatomeBlog.SuccubusDuel/files/CSV/Language/English/"'
 ```
 >(Note: You can also create a .bashrc file and copy it and then transfer it to your phone if you don't want to write it out on your phone!)
-17. Restart Termux by clicking 'exit' on the drop down notifcation, and open it again.
-18. You can now instantly update the translation by running the command `goToSuccubusDuelTranslation`, and copy the translation files to the game at any time by running the command `translationExport`. (Keep in mind Shizuku must be running for you to do this).
+17. Restart Termux by clicking 'exit' on the drop down notifcation, and open it again!
+- You can now update the translation by running the command `goToSuccubusDuelTranslation`
+- You copy the translation files to the game by running the command `translationExport`. (Keep in mind Shizuku must be running for you to do this).
 
 And that's it! Congradulations you made it! Give yourself a pat on your back ^^
 
