@@ -104,7 +104,7 @@ So, I'll explain one last thing on how you can make things way easier by condens
 alias goToSuccubusDuelTranslation="cd ~/storage/shared/Translation/Succubus-Duel-English-Translation/;git fetch;git pull;git status"
 alias translationExport='~/rish -c "cp -rf /storage/emulated/0/Translation/Succubus-Duel-English-Translation/CSV/Language/English/* storage/emulated/0/Android/data/com.IrojikakeMatomeBlog.SuccubusDuel/files/CSV/Language/English/"'
 ```
->(Note: You can also create a .bashrc file and copy it and then transfer it to your phone if you don't want to write it out on your phone!)
+>(Note: You can also create a .bashrc file and copy it and then transfer it to your phone if you don't want to write it out!)
 17. Restart Termux by clicking 'exit' on the drop down notifcation, and open it again!
 - You can update the translation (and go to the translation folder) by running the command `goToSuccubusDuelTranslation`
 - You can copy the translation files to the game by running the command `translationExport`. (Keep in mind Shizuku must be running for you to do this).
