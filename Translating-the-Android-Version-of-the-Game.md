@@ -95,8 +95,10 @@ This will quickly copy all the transltion files over and boom! Your game is tran
 
 ## Aliasing commands in .bashrc
 You're probably thinking, "Gira, those commands are way too long. I don't want to write them all the time!" And you're absolutely right xD
-So, I'll explain one last thing on how you can make things way easier by condensing the commands into an alias.
-15. Run the command `nano .bashrc`
+So, I'll explain one last thing on how you can make things way easier by condensing the commands into an alias.  
+
+15. Run the command `nano .bashrc`  
+
 16. Type out the following: 
 ```
 alias goToSuccubusDuelTranslation="cd ~/storage/shared/Translation/Succubus-Duel-English-Translation/;git fetch;git pull;git status"
