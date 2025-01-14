@@ -1,1 +1,0 @@
-# Translating the Mobile App
