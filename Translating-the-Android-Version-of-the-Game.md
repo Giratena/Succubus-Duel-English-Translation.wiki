@@ -47,7 +47,7 @@ It is however a little tricky and will require some technical steps that I expec
 
 ## Installing and setting up Termux  
 > Termux is basically a little terminal for your phone. 
-> You can use termux to do almost anything things like run linux can do, which will be very helpful for us in this guide ^^
+> You can use termux to do almost anything linux can do, which will be very helpful for us in this guide ^^
 1. Open [Termux](https://play.google.com/store/apps/details?id=com.termux). You should see a terminal.
 2. In Termux, enter the command `termux-setup-storage` to allow termux to access the storage on your phone. (for more information about termux-setup-storage click [here](https://wiki.termux.com/wiki/Termux-setup-storage).)
 3. After that's done, enter the command `cd storage/shared` to go to your phone folder
