@@ -1,4 +1,3 @@
-# How to translate the Android version of Succubus Duel
 Because android normally limits you from accessing the scoped storage of apps (which is where the CSV folder is located), translating the mobile version of the app can be a little tricky, and to be honest, took me a good while to work things out too.
 
 In this section, I'll do my best teach you how to easily patch the android version of Succubus Duel ^^
