@@ -31,8 +31,8 @@ This way is the most straight forward way. Though copying the files in this way 
 | Pros                                               | Cons                       |
 | -------------------------------------------------- |--------------------------  |
 | No Computer Required                               | Takes a while to set up    | 
-| Quick and repeatable once set up                   |                            | 
-| Always have the latest translation                 |                            |
+| Quick and repeatable once set up                   | Requires following some advanced instructions    | 
+| Always have the latest translation                 | Not for the short attention spans           |
 | Once set up, updating is super easy                |                            |
 
 Prerequisites:
