@@ -33,7 +33,7 @@ This way is the most straight forward way. Though copying the files in this way 
 | No Computer Required                               | Takes a while to set up    | 
 | Quick and repeatable once set up                   | Requires following some advanced instructions    | 
 | Always have the latest translation                 | Not for the short attention spans           |
-| Once set up, updating is super easy                |                            |
+| Once set up, never need to repeat the process again                |                            |
 
 Prerequisites:
 - [Termux](https://play.google.com/store/apps/details?id=com.termux)
