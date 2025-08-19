@@ -10,7 +10,7 @@ There are two ways:
 | Pros                                                          | Cons                       |
 | ------------------------------------------------------------- |--------------------------|
 | Requires no technical knowlege and is pretty basic to perform | The process can be quite tedious to repeat and may also take a while| 
-| |You'll need to repeat this process anytime you want to update the translation | 
+| Likely will be the definitive way once the translation is complete|You'll need to repeat this process anytime you want to update the translation | 
 |  |  Requires you connect your phone to a computer              |
 
 Prerequisites:
