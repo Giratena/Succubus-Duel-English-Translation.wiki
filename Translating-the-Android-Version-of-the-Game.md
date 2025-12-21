@@ -42,7 +42,7 @@ Prerequisites:
 
 This way is basically setting up a way to automate patching the game without the need of a computer. It's also repeatable, and easy to quickly patch the game with the latest version of the translation at any point. This is the method I have set up so I can quickly translate things in the game and then test it on mobile ^^
 
-It is however a little tricky and will require some technical steps that I expect many may be unfamiliar with. Still, I'll do my very best to explain how to do it! I hope you learn some cool things ^^
+It is however a little tricky and will require some technical steps that I expect many may be unfamiliar with. Still, I'll do my very best to explain how to do it! I hope you learn some cool things!
 
 ## Installing and setting up Termux  
 > Termux is basically a little terminal for your phone. 
